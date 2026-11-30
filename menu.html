@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#143d33" />
+    <title>Menu | Restaurant Chef Pillai Calicut</title>
+    <meta
+      name="description"
+      content="Browse a menu preview for Restaurant Chef Pillai Calicut and continue to its live ordering listing."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="shell nav-wrap">
+        <a
+          class="brand"
+          href="index.html#top"
+          aria-label="Restaurant Chef Pillai Calicut home"
+          ><img src="logo.svg" alt="Restaurant Chef Pillai" /></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span></span><span></span><span></span
+          ><span class="sr-only">Open navigation</span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="about.html">Our story</a
+          ><a href="menu.html">The menu</a><a href="gallery.html">Gallery</a
+          ><a href="contact.html">Find us</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-banner">
+        <div class="shell">
+          <p class="eyebrow eyebrow-dark">From the kitchen</p>
+          <h1>A menu rooted in Malabar.</h1>
+          <p>
+            Search the selected menu, filter by category, and check the linked
+            live listing for current availability and prices.
+          </p>
+        </div>
+      </section>
+      <section class="section menu-section" id="menu">
+        <div class="shell">
+          <div class="menu-intro">
+            <p class="eyebrow eyebrow-dark">From the kitchen</p>
+            <h2>A menu rooted<br />in <em>Malabar.</em></h2>
+            <p>
+              Fresh seafood, Kerala classics and a few playful signatures.
+              Filter the menu to find your next favourite.
+            </p>
+          </div>
+          <div class="menu-toolbar">
+            <div
+              class="menu-tabs"
+              role="group"
+              aria-label="Filter menu by category"
+            >
+              <button
+                class="menu-tab is-active"
+                type="button"
+                data-category="all"
+                aria-pressed="true"
+              >
+                All dishes
+              </button>
+              <button
+                class="menu-tab"
+                type="button"
+                data-category="signatures"
+                aria-pressed="false"
+              >
+                Signatures
+              </button>
+              <button
+                class="menu-tab"
+                type="button"
+                data-category="seafood"
+                aria-pressed="false"
+              >
+                Seafood
+              </button>
+              <button
+                class="menu-tab"
+                type="button"
+                data-category="curries"
+                aria-pressed="false"
+              >
+                Curries
+              </button>
+              <button
+                class="menu-tab"
+                type="button"
+                data-category="breads"
+                aria-pressed="false"
+              >
+                Breads &amp; rice
+              </button>
+              <button
+                class="menu-tab"
+                type="button"
+                data-category="vegetarian"
+                aria-pressed="false"
+              >
+                Vegetarian
+              </button>
+            </div>
+            <div class="menu-options">
+              <label class="search-field"
+                ><span class="sr-only">Search dishes</span
+                ><span aria-hidden="true">⌕</span
+                ><input
+                  id="menu-search"
+                  type="search"
+                  placeholder="Find a dish"
+                  autocomplete="off" /></label
+              ><label class="check-option"
+                ><input id="veg-only" type="checkbox" /><span
+                  >Vegetarian</span
+                ></label
+              ><label class="check-option"
+                ><input id="chef-picks" type="checkbox" /><span
+                  >Bestsellers</span
+                ></label
+              >
+            </div>
+          </div>
+          <p class="menu-count" id="menu-count" aria-live="polite"></p>
+          <div class="menu-grid" id="menu-grid"></div>
+          <p class="empty-state" id="menu-empty" hidden>
+            No dishes match those filters. Try another search.
+          </p>
+          <p class="menu-footnote">
+            This is a selection from the online menu; items and prices can
+            change. Open Swiggy for the full live menu. Please ask our team
+            about allergens.
+          </p>
+          <a
+            class="text-link menu-order-link"
+            href="https://www.swiggy.com/city/kozhikode/restaurant-chef-pillai-beach-road-vellayil-rest1052426"
+            target="_blank"
+            rel="noopener noreferrer"
+            >View the live menu on Swiggy <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="shell footer-main">
+        <a class="footer-brand" href="index.html#top"
+          ><img src="logo-white.svg" alt="Restaurant Chef Pillai Calicut"
+        /></a>
+        <p>Kerala’s coastal soul, served by the Arabian Sea.</p>
+        <nav aria-label="Footer navigation">
+          <a href="about.html">Our story</a><a href="menu.html">The menu</a
+          ><a href="gallery.html">Gallery</a><a href="contact.html">Visit us</a>
+        </nav>
+        <div class="footer-contact">
+          <a href="tel:+919061618989">+91&nbsp;90616&nbsp;18989</a
+          ><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+                  <a href="https://www.instagram.com/rcp.calicut/" target="_blank" rel="noopener noreferrer" aria-label="Restaurant Chef Pillai on Instagram">Instagram ↗</a>
+          <a href="https://linktr.ee/rcp.kozhikode" target="_blank" rel="noopener noreferrer" aria-label="Restaurant Chef Pillai social and ordering links">More links ↗</a></div>
+      </div>
+      <div class="shell footer-bottom">
+        <span>© 2026 Restaurant Chef Pillai Calicut</span
+        ><span>Beach Road, Vellayil · Kozhikode</span>
+      </div>
+    </footer>
+  </body>
+</html>

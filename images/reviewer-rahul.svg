@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="rahulBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="rahulSkin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C68642"/>
+      <stop offset="100%" stop-color="#AA6C39"/>
+    </linearGradient>
+    <linearGradient id="rahulShirt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#rahulBg)"/>
+
+  <!-- Shoulders & Shirt -->
+  <path d="M 18 90 C 22 72, 35 68, 50 68 C 65 68, 78 72, 82 90 Z" fill="url(#rahulShirt)"/>
+  <!-- Collar -->
+  <path d="M 42 68 L 50 78 L 58 68 Z" fill="#FFFFFF"/>
+
+  <!-- Neck -->
+  <rect x="44" y="52" width="12" height="18" rx="4" fill="url(#rahulSkin)"/>
+
+  <!-- Face -->
+  <ellipse cx="50" cy="42" rx="19" ry="22" fill="url(#rahulSkin)"/>
+
+  <!-- Hair & Beard -->
+  <!-- Hair -->
+  <path d="M 31 36 C 30 20, 42 16, 50 16 C 58 16, 70 20, 69 36 C 66 22, 54 21, 50 21 C 46 21, 34 22, 31 36 Z" fill="#1C1917"/>
+  <!-- Beard & Mustache -->
+  <path d="M 36 46 C 37 58, 44 64, 50 64 C 56 64, 63 58, 64 46 C 60 52, 55 54, 50 54 C 45 54, 40 52, 36 46 Z" fill="#1C1917"/>
+  <path d="M 42 47 C 45 45, 55 45, 58 47 C 55 49, 45 49, 42 47 Z" fill="#1C1917"/>
+
+  <!-- Eyes & Eyebrows -->
+  <ellipse cx="43" cy="38" rx="2.2" ry="2" fill="#1C1917"/>
+  <ellipse cx="57" cy="38" rx="2.2" ry="2" fill="#1C1917"/>
+  <path d="M 39 33 Q 43 31 47 33" stroke="#1C1917" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <path d="M 53 33 Q 57 31 61 33" stroke="#1C1917" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- Friendly Smile -->
+  <path d="M 45 51 Q 50 54 55 51" stroke="#FFFFFF" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Google Local Guide Star Badge Overlay -->
+  <g transform="translate(68, 68)">
+    <circle cx="14" cy="14" r="14" fill="#EA4335" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Local guide orange/yellow star -->
+    <polygon points="14,6 16.5,11.5 22.5,12 18,16 19.5,22 14,19 8.5,22 10,16 5.5,12 11.5,11.5" fill="#FBBC04"/>
+  </g>
+</svg>
